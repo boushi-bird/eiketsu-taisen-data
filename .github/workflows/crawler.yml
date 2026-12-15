@@ -2,9 +2,8 @@ name: Crawler
 
 on:
   schedule:
-    - cron: '03,27,51 22 * * *'
-    - cron: '11 0,23 * * *'
-    - cron: '17 2-14/4 * * *'
+    # JST 9:03, 11:03, 13:03, 17:03, 23:03, 7:03
+    - cron: '3 0,2,4,8,14,22 * * *'
   repository_dispatch:
     types:
       - start_crawl
